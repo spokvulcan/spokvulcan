@@ -4,6 +4,13 @@ I used to love writing code. Now I like vibecoding. Most of my projects started 
 
 <table>
 <tr>
+<td width="76" align="center"><a href="https://yapalo.com"><img src="assets/yapalo.png" width="52" height="52" alt="Yapalo icon: Jóni, a ginger cat in a yellow scarf"></a></td>
+<td>
+<b><a href="https://yapalo.com">Yapalo</a></b> &nbsp;<sub>Web</sub><br>
+Icelandic from zero for people who live in Iceland, with short daily lessons and a real voice for every word, in English or Ukrainian.
+</td>
+</tr>
+<tr>
 <td width="76" align="center"><a href="https://apps.apple.com/app/london-system-chess/id6815626538"><img src="assets/chess.png" width="52" height="52" alt="London System Chess icon: Bertie, a bishop in a bowler hat"></a></td>
 <td>
 <b><a href="https://apps.apple.com/app/london-system-chess/id6815626538">London System Chess</a></b> &nbsp;<sub>iPhone and iPad</sub><br>
